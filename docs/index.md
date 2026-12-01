@@ -1,11 +1,13 @@
 ---
 title: Automating Instructional Design
 description: Learn to transform learning objectives into interactive MicroSims using AI-assisted tools
-image: /img/cover.jpg
-og:image: /img/cover.jpg
-twitter:image: /img/cover.jpg
+image: img/cover.png
+og:image: img/cover.png
+twitter:image: img/cover.png
 hide:
   - toc
+social:
+   cards: false
 ---
 <style>
 .md-content__inner h1 {display: none !important;}

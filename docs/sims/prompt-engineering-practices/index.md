@@ -1,9 +1,9 @@
 ---
 title: Prompt Engineering Practices
 description: An interactive infographic providing a quick reference for crafting effective MicroSim generation prompts, organized into five expandable sections with good and bad examples.
-image: /sims/prompt-engineering-practices/prompt-engineering-practices.png
-og:image: /sims/prompt-engineering-practices/prompt-engineering-practices.png
-twitter:image: /sims/prompt-engineering-practices/prompt-engineering-practices.png
+image: sims/prompt-engineering-practices/prompt-engineering-practices.png
+og:image: sims/prompt-engineering-practices/prompt-engineering-practices.png
+twitter:image: sims/prompt-engineering-practices/prompt-engineering-practices.png
 quality_score: 85
 social:
    cards: false

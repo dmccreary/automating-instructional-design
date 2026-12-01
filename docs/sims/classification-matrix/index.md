@@ -1,9 +1,9 @@
 ---
 title: Classification Matrix
 description: An interactive 2x2 classification matrix where learners drag and drop items to classify them by two criteria - complexity and impact.
-image: /sims/classification-matrix/classification-matrix.png
-og:image: /sims/classification-matrix/classification-matrix.png
-twitter:image: /sims/classification-matrix/classification-matrix.png
+image: sims/classification-matrix/classification-matrix.png
+og:image: sims/classification-matrix/classification-matrix.png
+twitter:image: sims/classification-matrix/classification-matrix.png
 quality_score: 85
 social:
    cards: false

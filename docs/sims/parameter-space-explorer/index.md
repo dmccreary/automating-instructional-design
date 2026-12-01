@@ -1,9 +1,9 @@
 ---
 title: Parameter Space Explorer
 description: An interactive tool for exploring parameter spaces and system behaviors using the Lorenz chaotic system as an example. Features heat map visualization, attractor rendering, and exploration tracking.
-image: /sims/parameter-space-explorer/parameter-space-explorer.png
-og:image: /sims/parameter-space-explorer/parameter-space-explorer.png
-twitter:image: /sims/parameter-space-explorer/parameter-space-explorer.png
+image: sims/parameter-space-explorer/parameter-space-explorer.png
+og:image: sims/parameter-space-explorer/parameter-space-explorer.png
+twitter:image: sims/parameter-space-explorer/parameter-space-explorer.png
 quality_score: 85
 social:
    cards: false

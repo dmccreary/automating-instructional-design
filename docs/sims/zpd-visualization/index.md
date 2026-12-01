@@ -1,9 +1,9 @@
 ---
 title: Zone of Proximal Development Visualization
 description: An interactive visualization of Vygotsky's Zone of Proximal Development showing three concentric learning zones with adjustable scaffolding level.
-image: /sims/zpd-visualization/zpd-visualization.png
-og:image: /sims/zpd-visualization/zpd-visualization.png
-twitter:image: /sims/zpd-visualization/zpd-visualization.png
+image: sims/zpd-visualization/zpd-visualization.png
+og:image: sims/zpd-visualization/zpd-visualization.png
+twitter:image: sims/zpd-visualization/zpd-visualization.png
 social:
    cards: false
 ---

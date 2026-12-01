@@ -1,9 +1,9 @@
 ---
 title: SMART Learning Objectives Framework
 description: An interactive visualization of the SMART framework showing Specific, Measurable, Achievable, Relevant, and Time-bound components for writing effective learning objectives.
-image: /sims/smart-objectives/smart-objectives.png
-og:image: /sims/smart-objectives/smart-objectives.png
-twitter:image: /sims/smart-objectives/smart-objectives.png
+image: sims/smart-objectives/smart-objectives.png
+og:image: sims/smart-objectives/smart-objectives.png
+twitter:image: sims/smart-objectives/smart-objectives.png
 quality_score: 85
 social:
    cards: false

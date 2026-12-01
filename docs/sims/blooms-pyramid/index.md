@@ -1,9 +1,9 @@
 ---
 title: Bloom's Taxonomy Pyramid
 description: An interactive visualization of Bloom's Taxonomy showing the six cognitive levels from Remember to Create, with hover descriptions and click-through examples.
-image: /sims/blooms-pyramid/blooms-pyramid.png
-og:image: /sims/blooms-pyramid/blooms-pyramid.png
-twitter:image: /sims/blooms-pyramid/blooms-pyramid.png
+image: sims/blooms-pyramid/blooms-pyramid.png
+og:image: sims/blooms-pyramid/blooms-pyramid.png
+twitter:image: sims/blooms-pyramid/blooms-pyramid.png
 quality_score: 85
 social:
    cards: false

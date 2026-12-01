@@ -1,9 +1,9 @@
 ---
 title: Evaluation Rubric Builder
 description: An interactive tool for creating custom evaluation rubrics by selecting and weighting criteria from categories including Technical, Pedagogical, UX Design, and Domain-Specific considerations.
-image: /sims/evaluation-rubric-builder/evaluation-rubric-builder.png
-og:image: /sims/evaluation-rubric-builder/evaluation-rubric-builder.png
-twitter:image: /sims/evaluation-rubric-builder/evaluation-rubric-builder.png
+image: sims/evaluation-rubric-builder/evaluation-rubric-builder.png
+og:image: sims/evaluation-rubric-builder/evaluation-rubric-builder.png
+twitter:image: sims/evaluation-rubric-builder/evaluation-rubric-builder.png
 quality_score: 85
 social:
    cards: false

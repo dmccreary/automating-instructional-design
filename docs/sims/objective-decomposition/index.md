@@ -1,9 +1,9 @@
 ---
 title: Objective Decomposition Tree
 description: An interactive visualization showing how compound learning objectives decompose into skill clusters and atomic concepts using a hierarchical tree structure.
-image: /sims/objective-decomposition/objective-decomposition.png
-og:image: /sims/objective-decomposition/objective-decomposition.png
-twitter:image: /sims/objective-decomposition/objective-decomposition.png
+image: sims/objective-decomposition/objective-decomposition.png
+og:image: sims/objective-decomposition/objective-decomposition.png
+twitter:image: sims/objective-decomposition/objective-decomposition.png
 quality_score: 85
 social:
    cards: false

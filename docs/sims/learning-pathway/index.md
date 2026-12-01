@@ -1,9 +1,9 @@
 ---
 title: Learning Pathway Explorer
 description: An interactive visualization for exploring learning pathways through prerequisite dependencies. Mark concepts as known, see which concepts unlock, and trace valid paths to learning goals.
-image: /sims/learning-pathway/learning-pathway.png
-og:image: /sims/learning-pathway/learning-pathway.png
-twitter:image: /sims/learning-pathway/learning-pathway.png
+image: sims/learning-pathway/learning-pathway.png
+og:image: sims/learning-pathway/learning-pathway.png
+twitter:image: sims/learning-pathway/learning-pathway.png
 social:
    cards: false
 ---
@@ -101,6 +101,6 @@ Students demonstrate understanding by correctly identifying prerequisite chains 
 
 ## References
 
-- [Learning Graphs](../../chapters/03/index.md) - Understanding concept dependencies
+- [Learning Graphs](../../chapters/03-microsim-pattern-library/index.md) - Understanding concept dependencies
 - [Directed Acyclic Graphs](https://en.wikipedia.org/wiki/Directed_acyclic_graph) - The mathematical structure behind learning graphs
 - [Prerequisite Learning](https://en.wikipedia.org/wiki/Mastery_learning) - Educational theory on sequential skill acquisition

@@ -1,9 +1,9 @@
 ---
 title: Cause-Effect Display
 description: An interactive demonstration of the standard MicroSim structure with a control panel for input variables (causes) and a visualization area showing output effects (water state changes).
-image: /sims/cause-effect-display/cause-effect-display.png
-og:image: /sims/cause-effect-display/cause-effect-display.png
-twitter:image: /sims/cause-effect-display/cause-effect-display.png
+image: sims/cause-effect-display/cause-effect-display.png
+og:image: sims/cause-effect-display/cause-effect-display.png
+twitter:image: sims/cause-effect-display/cause-effect-display.png
 quality_score: 85
 social:
    cards: false

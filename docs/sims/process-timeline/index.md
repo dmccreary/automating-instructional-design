@@ -1,9 +1,9 @@
 ---
 title: Process Timeline
 description: An interactive process timeline showing the steps in an instructional design workflow. Click steps to highlight and view details, navigate with Previous/Next buttons.
-image: /sims/process-timeline/process-timeline.png
-og:image: /sims/process-timeline/process-timeline.png
-twitter:image: /sims/process-timeline/process-timeline.png
+image: sims/process-timeline/process-timeline.png
+og:image: sims/process-timeline/process-timeline.png
+twitter:image: sims/process-timeline/process-timeline.png
 social:
    cards: false
 ---
@@ -98,5 +98,5 @@ Students demonstrate understanding by correctly explaining the purpose of each s
 ## References
 
 - [ADDIE Model](https://en.wikipedia.org/wiki/ADDIE_Model) - The foundational instructional design framework
-- [Instructional Design](../../chapters/01/index.md) - Introduction to instructional design concepts
-- [Learning Objectives](../../chapters/02/index.md) - How to define effective learning objectives
+- [Instructional Design](../../chapters/01-foundations-learning-objective-analysis/index.md) - Introduction to instructional design concepts
+- [Learning Objectives](../../chapters/02-prerequisite-analysis-microsim-fundamentals/index.md) - How to define effective learning objectives

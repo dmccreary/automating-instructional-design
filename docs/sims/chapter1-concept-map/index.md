@@ -1,9 +1,9 @@
 ---
 title: Chapter 1 Concept Map
 description: An interactive concept map showing the relationships between all 17 concepts covered in Chapter 1 - Foundations of Learning Objective Analysis.
-image: /sims/chapter1-concept-map/chapter1-concept-map.png
-og:image: /sims/chapter1-concept-map/chapter1-concept-map.png
-twitter:image: /sims/chapter1-concept-map/chapter1-concept-map.png
+image: sims/chapter1-concept-map/chapter1-concept-map.png
+og:image: sims/chapter1-concept-map/chapter1-concept-map.png
+twitter:image: sims/chapter1-concept-map/chapter1-concept-map.png
 quality_score: 85
 social:
    cards: false

@@ -1,9 +1,9 @@
 ---
 title: Cognitive Load Simulator
 description: An interactive simulator for experimenting with instructional design choices and visualizing their impact on intrinsic, extraneous, and germane cognitive load.
-image: /sims/cognitive-load-simulator/cognitive-load-simulator.png
-og:image: /sims/cognitive-load-simulator/cognitive-load-simulator.png
-twitter:image: /sims/cognitive-load-simulator/cognitive-load-simulator.png
+image: sims/cognitive-load-simulator/cognitive-load-simulator.png
+og:image: sims/cognitive-load-simulator/cognitive-load-simulator.png
+twitter:image: sims/cognitive-load-simulator/cognitive-load-simulator.png
 social:
    cards: false
 ---

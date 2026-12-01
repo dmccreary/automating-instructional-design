@@ -1,9 +1,9 @@
 ---
 title: Acceptance Test Matrix
 description: An interactive matrix for tracking MicroSim acceptance criteria across functional, pedagogical, technical, and assessment dimensions with pass/fail tracking and markdown export.
-image: /sims/acceptance-test-matrix/acceptance-test-matrix.png
-og:image: /sims/acceptance-test-matrix/acceptance-test-matrix.png
-twitter:image: /sims/acceptance-test-matrix/acceptance-test-matrix.png
+image: sims/acceptance-test-matrix/acceptance-test-matrix.png
+og:image: sims/acceptance-test-matrix/acceptance-test-matrix.png
+twitter:image: sims/acceptance-test-matrix/acceptance-test-matrix.png
 social:
    cards: false
 ---

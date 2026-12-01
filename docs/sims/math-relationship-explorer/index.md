@@ -1,9 +1,9 @@
 ---
 title: Math Relationship Explorer - Logistic Function
 description: An interactive visualization for exploring the logistic function f(x) = L/(1 + e^(-k(x-x0))) with parameter manipulation, derivatives, integrals, and mathematical annotations.
-image: /sims/math-relationship-explorer/math-relationship-explorer.png
-og:image: /sims/math-relationship-explorer/math-relationship-explorer.png
-twitter:image: /sims/math-relationship-explorer/math-relationship-explorer.png
+image: sims/math-relationship-explorer/math-relationship-explorer.png
+og:image: sims/math-relationship-explorer/math-relationship-explorer.png
+twitter:image: sims/math-relationship-explorer/math-relationship-explorer.png
 quality_score: 85
 social:
    cards: false

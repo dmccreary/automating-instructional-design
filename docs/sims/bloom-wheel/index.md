@@ -1,9 +1,9 @@
 ---
 title: Bloom's Taxonomy Action Verb Wheel
 description: An interactive tool for selecting appropriate action verbs when writing learning objectives at different Bloom's Taxonomy levels.
-image: /sims/bloom-wheel/bloom-wheel.png
-og:image: /sims/bloom-wheel/bloom-wheel.png
-twitter:image: /sims/bloom-wheel/bloom-wheel.png
+image: sims/bloom-wheel/bloom-wheel.png
+og:image: sims/bloom-wheel/bloom-wheel.png
+twitter:image: sims/bloom-wheel/bloom-wheel.png
 social:
    cards: false
 ---

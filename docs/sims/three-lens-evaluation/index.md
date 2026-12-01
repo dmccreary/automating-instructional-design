@@ -1,9 +1,9 @@
 ---
 title: Three-Lens Evaluation Model
 description: An interactive Venn diagram showing how Technical, Pedagogical, and UX evaluation dimensions interact to form a complete MicroSim quality assessment framework.
-image: /sims/three-lens-evaluation/three-lens-evaluation.png
-og:image: /sims/three-lens-evaluation/three-lens-evaluation.png
-twitter:image: /sims/three-lens-evaluation/three-lens-evaluation.png
+image: sims/three-lens-evaluation/three-lens-evaluation.png
+og:image: sims/three-lens-evaluation/three-lens-evaluation.png
+twitter:image: sims/three-lens-evaluation/three-lens-evaluation.png
 social:
    cards: false
 ---

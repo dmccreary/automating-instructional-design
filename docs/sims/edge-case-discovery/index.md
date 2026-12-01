@@ -1,9 +1,9 @@
 ---
 title: Edge Case Discovery Simulator
 description: An interactive simulation where students experiment with physics parameters to identify edge cases like negative gravity, oversized objects, and energy conservation violations.
-image: /sims/edge-case-discovery/edge-case-discovery.png
-og:image: /sims/edge-case-discovery/edge-case-discovery.png
-twitter:image: /sims/edge-case-discovery/edge-case-discovery.png
+image: sims/edge-case-discovery/edge-case-discovery.png
+og:image: sims/edge-case-discovery/edge-case-discovery.png
+twitter:image: sims/edge-case-discovery/edge-case-discovery.png
 quality_score: 85
 social:
    cards: false

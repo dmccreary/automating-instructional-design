@@ -1,9 +1,9 @@
 ---
 title: Paradigm Affordance Matrix
 description: An interactive matrix showing how different visualization paradigms (Timeline, Map, Network, Chart, Flowchart) afford different learning interactions across Bloom's Taxonomy levels.
-image: /sims/paradigm-affordance/paradigm-affordance.png
-og:image: /sims/paradigm-affordance/paradigm-affordance.png
-twitter:image: /sims/paradigm-affordance/paradigm-affordance.png
+image: sims/paradigm-affordance/paradigm-affordance.png
+og:image: sims/paradigm-affordance/paradigm-affordance.png
+twitter:image: sims/paradigm-affordance/paradigm-affordance.png
 social:
    cards: false
 ---

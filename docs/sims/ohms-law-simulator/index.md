@@ -1,9 +1,9 @@
 ---
 title: Ohm's Law Circuit Simulator
 description: An interactive circuit simulator demonstrating Ohm's Law (V = IR) with animated current flow, adjustable voltage and resistance, and real-time calculations.
-image: /sims/ohms-law-simulator/ohms-law-simulator.png
-og:image: /sims/ohms-law-simulator/ohms-law-simulator.png
-twitter:image: /sims/ohms-law-simulator/ohms-law-simulator.png
+image: sims/ohms-law-simulator/ohms-law-simulator.png
+og:image: sims/ohms-law-simulator/ohms-law-simulator.png
+twitter:image: sims/ohms-law-simulator/ohms-law-simulator.png
 quality_score: 90
 social:
    cards: false

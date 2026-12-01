@@ -1,9 +1,9 @@
 ---
 title: Automated vs Human Evaluation Matrix
 description: An interactive 2x2 matrix that helps students distinguish evaluation criteria suitable for automation versus those requiring human judgment.
-image: /sims/automated-human-evaluation/automated-human-evaluation.png
-og:image: /sims/automated-human-evaluation/automated-human-evaluation.png
-twitter:image: /sims/automated-human-evaluation/automated-human-evaluation.png
+image: sims/automated-human-evaluation/automated-human-evaluation.png
+og:image: sims/automated-human-evaluation/automated-human-evaluation.png
+twitter:image: sims/automated-human-evaluation/automated-human-evaluation.png
 quality_score: 85
 social:
    cards: false

@@ -1,9 +1,9 @@
 ---
 title: Chart Selection Matrix
 description: An interactive decision matrix that crosses five data types with five question types to recommend a chart. Click a chart for guidance and a sample, or practice choosing the right chart for nine scenarios.
-image: /sims/chart-selection/chart-selection.png
-og:image: /sims/chart-selection/chart-selection.png
-twitter:image: /sims/chart-selection/chart-selection.png
+image: sims/chart-selection/chart-selection.png
+og:image: sims/chart-selection/chart-selection.png
+twitter:image: sims/chart-selection/chart-selection.png
 social:
    cards: false
 quality_score: 100

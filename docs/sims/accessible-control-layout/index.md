@@ -1,9 +1,9 @@
 ---
 title: Accessible Control Layout
 description: An interactive diagram showing recommended MicroSim structure with proper accessibility for mouse, keyboard, and screen reader users.
-image: /sims/accessible-control-layout/accessible-control-layout.png
-og:image: /sims/accessible-control-layout/accessible-control-layout.png
-twitter:image: /sims/accessible-control-layout/accessible-control-layout.png
+image: sims/accessible-control-layout/accessible-control-layout.png
+og:image: sims/accessible-control-layout/accessible-control-layout.png
+twitter:image: sims/accessible-control-layout/accessible-control-layout.png
 social:
    cards: false
 ---

@@ -1,9 +1,9 @@
 ---
 title: Spatial Visualization Types
 description: An interactive guide showing six types of spatial visualizations - Geographic Map, Schematic Diagram, Floor Plan, Anatomical View, Network Topology, and 3D Model - with guidance on when to use each type.
-image: /sims/spatial-viz-types/spatial-viz-types.png
-og:image: /sims/spatial-viz-types/spatial-viz-types.png
-twitter:image: /sims/spatial-viz-types/spatial-viz-types.png
+image: sims/spatial-viz-types/spatial-viz-types.png
+og:image: sims/spatial-viz-types/spatial-viz-types.png
+twitter:image: sims/spatial-viz-types/spatial-viz-types.png
 social:
    cards: false
 ---

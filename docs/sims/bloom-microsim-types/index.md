@@ -1,9 +1,9 @@
 ---
 title: Bloom's Taxonomy MicroSim Types
 description: An interactive pyramid infographic showing appropriate MicroSim types for each level of Bloom's Taxonomy, with design considerations and case studies.
-image: /sims/bloom-microsim-types/bloom-microsim-types.png
-og:image: /sims/bloom-microsim-types/bloom-microsim-types.png
-twitter:image: /sims/bloom-microsim-types/bloom-microsim-types.png
+image: sims/bloom-microsim-types/bloom-microsim-types.png
+og:image: sims/bloom-microsim-types/bloom-microsim-types.png
+twitter:image: sims/bloom-microsim-types/bloom-microsim-types.png
 quality_score: 90
 social:
    cards: false

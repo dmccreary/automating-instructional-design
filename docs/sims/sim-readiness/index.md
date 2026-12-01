@@ -1,9 +1,9 @@
 ---
 title: MicroSim Readiness Assessment
 description: An interactive decision tree flowchart to evaluate if a learning objective is suitable for MicroSim development, assessing interactivity, visualization, feedback, and scope criteria.
-image: /sims/sim-readiness/sim-readiness.png
-og:image: /sims/sim-readiness/sim-readiness.png
-twitter:image: /sims/sim-readiness/sim-readiness.png
+image: sims/sim-readiness/sim-readiness.png
+og:image: sims/sim-readiness/sim-readiness.png
+twitter:image: sims/sim-readiness/sim-readiness.png
 quality_score: 85
 social:
    cards: false

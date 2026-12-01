@@ -1,9 +1,9 @@
 ---
 title: Accessibility Audit Workflow
 description: An interactive flowchart for conducting systematic accessibility audits on MicroSims, evaluating keyboard navigation, screen reader compatibility, color contrast, motion, and touch accessibility.
-image: /sims/accessibility-audit-workflow/accessibility-audit-workflow.png
-og:image: /sims/accessibility-audit-workflow/accessibility-audit-workflow.png
-twitter:image: /sims/accessibility-audit-workflow/accessibility-audit-workflow.png
+image: sims/accessibility-audit-workflow/accessibility-audit-workflow.png
+og:image: sims/accessibility-audit-workflow/accessibility-audit-workflow.png
+twitter:image: sims/accessibility-audit-workflow/accessibility-audit-workflow.png
 quality_score: 85
 social:
    cards: false

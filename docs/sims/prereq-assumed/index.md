@@ -1,9 +1,9 @@
 ---
 title: Prerequisite vs Assumed Knowledge
 description: An interactive visualization showing the three layers of knowledge foundations - Assumed Knowledge, Prerequisite Knowledge, and New Content - and how they build upon each other.
-image: /sims/prereq-assumed/prereq-assumed.png
-og:image: /sims/prereq-assumed/prereq-assumed.png
-twitter:image: /sims/prereq-assumed/prereq-assumed.png
+image: sims/prereq-assumed/prereq-assumed.png
+og:image: sims/prereq-assumed/prereq-assumed.png
+twitter:image: sims/prereq-assumed/prereq-assumed.png
 quality_score: 85
 social:
    cards: false

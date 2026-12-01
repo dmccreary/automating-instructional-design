@@ -1,9 +1,9 @@
 ---
 title: Chart Type Selection Guide
 description: An interactive infographic that helps learners quickly identify the appropriate chart type based on their data characteristics and communication goals.
-image: /sims/chart-type-selection/chart-type-selection.png
-og:image: /sims/chart-type-selection/chart-type-selection.png
-twitter:image: /sims/chart-type-selection/chart-type-selection.png
+image: sims/chart-type-selection/chart-type-selection.png
+og:image: sims/chart-type-selection/chart-type-selection.png
+twitter:image: sims/chart-type-selection/chart-type-selection.png
 quality_score: 85
 social:
    cards: false

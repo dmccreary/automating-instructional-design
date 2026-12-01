@@ -1,9 +1,9 @@
 ---
 title: Specification Quality Checklist
 description: An interactive checklist for evaluating the completeness and quality of MicroSim specifications before generation, covering educational foundation, visual design, interactivity, and technical details.
-image: /sims/spec-quality-checklist/spec-quality-checklist.png
-og:image: /sims/spec-quality-checklist/spec-quality-checklist.png
-twitter:image: /sims/spec-quality-checklist/spec-quality-checklist.png
+image: sims/spec-quality-checklist/spec-quality-checklist.png
+og:image: sims/spec-quality-checklist/spec-quality-checklist.png
+twitter:image: sims/spec-quality-checklist/spec-quality-checklist.png
 quality_score: 85
 social:
    cards: false

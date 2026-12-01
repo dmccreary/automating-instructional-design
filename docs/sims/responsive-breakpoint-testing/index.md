@@ -1,9 +1,9 @@
 ---
 title: Responsive Breakpoint Testing
 description: An interactive visualization for evaluating MicroSim adaptability across device sizes, from desktop to mobile.
-image: /sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
-og:image: /sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
-twitter:image: /sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
+image: sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
+og:image: sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
+twitter:image: sims/responsive-breakpoint-testing/responsive-breakpoint-testing.png
 social:
    cards: false
 ---

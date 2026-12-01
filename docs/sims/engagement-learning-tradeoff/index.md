@@ -1,9 +1,9 @@
 ---
 title: Engagement-Learning Tradeoff
 description: An interactive scatter plot exploring the relationship between engagement features and learning effectiveness, helping designers find the optimal balance.
-image: /sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
-og:image: /sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
-twitter:image: /sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
+image: sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
+og:image: sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
+twitter:image: sims/engagement-learning-tradeoff/engagement-learning-tradeoff.png
 social:
    cards: false
 ---

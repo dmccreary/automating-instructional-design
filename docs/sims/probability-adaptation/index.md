@@ -1,9 +1,9 @@
 ---
 title: Probability Concept Adaptation
 description: An interactive comparison showing how a single probability concept is adapted for seven different audience levels, from early childhood games to corporate decision tools.
-image: /sims/probability-adaptation/probability-adaptation.png
-og:image: /sims/probability-adaptation/probability-adaptation.png
-twitter:image: /sims/probability-adaptation/probability-adaptation.png
+image: sims/probability-adaptation/probability-adaptation.png
+og:image: sims/probability-adaptation/probability-adaptation.png
+twitter:image: sims/probability-adaptation/probability-adaptation.png
 social:
    cards: false
 ---

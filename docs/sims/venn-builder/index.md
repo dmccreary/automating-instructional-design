@@ -1,9 +1,9 @@
 ---
 title: Venn Diagram Builder
 description: An interactive Venn diagram where learners drag and drop items into the correct regions to understand set relationships and classification.
-image: /sims/venn-builder/venn-builder.png
-og:image: /sims/venn-builder/venn-builder.png
-twitter:image: /sims/venn-builder/venn-builder.png
+image: sims/venn-builder/venn-builder.png
+og:image: sims/venn-builder/venn-builder.png
+twitter:image: sims/venn-builder/venn-builder.png
 quality_score: 85
 social:
    cards: false

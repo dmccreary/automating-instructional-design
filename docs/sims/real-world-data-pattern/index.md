@@ -1,9 +1,9 @@
 ---
 title: Real-World Data Pattern MicroSim
 description: An interactive climate modeling MicroSim that compares simulation-generated data with real-world observations, teaching students to evaluate model accuracy and interpret authentic data patterns.
-image: /sims/real-world-data-pattern/real-world-data-pattern.png
-og:image: /sims/real-world-data-pattern/real-world-data-pattern.png
-twitter:image: /sims/real-world-data-pattern/real-world-data-pattern.png
+image: sims/real-world-data-pattern/real-world-data-pattern.png
+og:image: sims/real-world-data-pattern/real-world-data-pattern.png
+twitter:image: sims/real-world-data-pattern/real-world-data-pattern.png
 quality_score: 90
 social:
    cards: false

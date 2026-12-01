@@ -1,8 +1,10 @@
 ---
 title: The Story of Bloom's Taxonomy
 description: A 12-panel graphic novel that chronicles the creation of the Boom Taxonomy and its impact on education.
-image: /sims/bloom/cover.png
-og:image: /sims/bloom/cover.png
+image: stories/bloom/cover.png
+og:image: stories/bloom/cover.png
+social:
+   cards: false
 ---
 # The Story of Bloom's Taxonomy
 

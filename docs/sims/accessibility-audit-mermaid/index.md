@@ -1,8 +1,10 @@
 ---
 title: Accessibility Audit Workflow (Mermaid)
 description: Interactive Mermaid-based flowchart for conducting systematic accessibility audits on MicroSims with Pass/Fail tracking.
-image: /sims/accessibility-audit-mermaid/accessibility-audit-mermaid.png
+image: sims/accessibility-audit-mermaid/accessibility-audit-mermaid.png
 quality_score: 85
+social:
+   cards: false
 ---
 
 # Accessibility Audit Workflow (Mermaid Version)

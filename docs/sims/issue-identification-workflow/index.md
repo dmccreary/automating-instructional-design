@@ -1,9 +1,9 @@
 ---
 title: Issue Identification Workflow
 description: An interactive decision tree with testing checkpoints for systematically finding and categorizing issues in generated MicroSim code, guiding users through syntax checks, load tests, visual inspection, functional testing, edge cases, specification review, and code quality assessment.
-image: /sims/issue-identification-workflow/issue-identification-workflow.png
-og:image: /sims/issue-identification-workflow/issue-identification-workflow.png
-twitter:image: /sims/issue-identification-workflow/issue-identification-workflow.png
+image: sims/issue-identification-workflow/issue-identification-workflow.png
+og:image: sims/issue-identification-workflow/issue-identification-workflow.png
+twitter:image: sims/issue-identification-workflow/issue-identification-workflow.png
 quality_score: 85
 social:
    cards: false

@@ -8,8 +8,10 @@ repo_url: 'https://github.com/dmccreary/automating-instructional-design'
 edit_uri: 'blob/main/docs'
 
 exclude_docs: |
-  img/mascot/character-sheet.md
-  img/mascot/image-prompts.md
+  **/character-sheet.md
+  **/*image-prompt*.md
+  **/*cover-prompt*.md
+  **/TODO.md
 
 nav:
   - Home: index.md
@@ -57,7 +59,8 @@ nav:
   
   - Appendices:
     - List of Appendices: appendices/index.md
-    - MicroSim Quality Metrics: appendices/microsim-quality-metrics/index.md
+    - MicroSim Quality Metrics: appendices/microsim-quality-metrics.md
+    - MicroSim Reuse: appendices/microsim-reuse.md
 
   - MicroSims:
     - List of MicroSims: sims/index.md
@@ -197,6 +200,8 @@ nav:
 
 theme:
   name: material
+  custom_dir: overrides
+  variant: classic
   logo: img/logo.png
   favicon: img/favicon.ico
   palette:
@@ -214,10 +219,11 @@ theme:
     # this adds the prev and next icons in the footer
     - navigation.footer
     - content.action.edit
+hooks:
+  - hooks/mkdocs_serve_warning.py
 plugins:
   - search
   - social
-  - social_override
 markdown_extensions:
   # Order is important!
   - md_in_html
