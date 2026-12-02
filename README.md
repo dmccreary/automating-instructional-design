@@ -2,6 +2,7 @@
 
 [![MkDocs](https://img.shields.io/badge/Made%20with-MkDocs-526CFE?logo=materialformkdocs)](https://www.mkdocs.org/)
 [![Material for MkDocs](https://img.shields.io/badge/Material%20for%20MkDocs-526CFE?logo=materialformkdocs)](https://squidfunk.github.io/mkdocs-material/)
+[![Zensical](https://img.shields.io/badge/Also%20builds%20with-Zensical-1a1a2e)](https://zensical.org)
 [![GitHub Pages](https://img.shields.io/badge/View%20on-GitHub%20Pages-blue?logo=github)](https://dmccreary.github.io/automating-instructional-design/)
 [![GitHub](https://img.shields.io/badge/GitHub-dmccreary%2Fautomating--instructional--design-blue?logo=github)](https://github.com/dmccreary/automating-instructional-design)
 [![Claude Code](https://img.shields.io/badge/Built%20with-Claude%20Code-DA7857?logo=anthropic)](https://claude.ai/code)
@@ -18,7 +19,7 @@ Visit the interactive textbook at: [https://dmccreary.github.io/automating-instr
 
 This is an interactive, AI-generated intelligent textbook on **Automating Instructional Design**—a hands-on guide for educators and training professionals who want to transform learning objectives into interactive educational simulations (MicroSims) using AI-assisted tools.
 
-Built using MkDocs with the Material theme, this course incorporates learning graphs with 200 concepts and dependencies, interactive MicroSims built with p5.js and vis-network, and AI-assisted content generation using Claude Code skills. The textbook follows Bloom's Taxonomy (2001 revision) for learning outcomes and uses concept dependency graphs to ensure proper prerequisite sequencing.
+Built using MkDocs with the Material theme (this project also builds with Zensical, the Rust-based successor to MkDocs from the same team), this course incorporates learning graphs with 200 concepts and dependencies, interactive MicroSims built with p5.js and vis-network, and AI-assisted content generation using Claude Code skills. The textbook follows Bloom's Taxonomy (2001 revision) for learning outcomes and uses concept dependency graphs to ensure proper prerequisite sequencing.
 
 Whether you're a K-12 teacher, corporate trainer, instructional designer, or curriculum developer, this course provides comprehensive coverage of how to analyze learning objectives, select visualization paradigms, write effective specifications, and generate working simulations—all without writing code yourself.
 
@@ -51,7 +52,8 @@ cd automating-instructional-design
 This project uses MkDocs with the Material theme:
 
 ```bash
-pip install mkdocs mkdocs-material[imaging]
+pip install mkdocs mkdocs-material[imaging]   # the established builder
+pip install zensical                          # the new one
 ```
 
 For social card generation on macOS, install system dependencies:
@@ -67,23 +69,23 @@ Build the site:
 
 ```bash
 mkdocs build
+# or: zensical build -s
 ```
 
 Serve locally for development (with live reload):
 
 ```bash
 mkdocs serve
+# or: zensical serve
 ```
 
 Open your browser to `http://127.0.0.1:8000/automating-instructional-design/`
 
-### Deploy to GitHub Pages
+### Deployment
 
-```bash
-mkdocs gh-deploy
-```
-
-This will build the site and push it to the `gh-pages` branch.
+Every push to `main` builds and deploys automatically via
+[`.github/workflows/docs.yml`](.github/workflows/docs.yml) (GitHub Actions →
+GitHub Pages). There is no manual deploy step.
 
 ### Using the Course
 
@@ -179,6 +181,7 @@ This project is built on the shoulders of giants in the open source community:
 
 - **[MkDocs](https://www.mkdocs.org/)** - Static site generator optimized for project documentation
 - **[Material for MkDocs](https://squidfunk.github.io/mkdocs-material/)** - Beautiful, responsive theme
+- **[Zensical](https://zensical.org)** — the Rust-based successor to MkDocs, built by the Material for MkDocs team, which this project also builds with
 - **[p5.js](https://p5js.org/)** - Creative coding library from NYU ITP for MicroSim animations
 - **[vis-network](https://visjs.org/)** - Network visualization library for learning graphs
 - **[Claude AI](https://claude.ai)** by Anthropic - AI-assisted content generation
